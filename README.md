@@ -1,7 +1,7 @@
 # Petals &amp; Purpose — Brand Guide
 
-The living brand guide for **Petals &amp; Purpose**, a small floral studio in Waukesha, Wisconsin.
-Handcrafted, one-of-a-kind arrangements — with a portion of every sale supporting grassroots charities.
+The living brand guide for **Petals &amp; Purpose**, a nonprofit floral studio in Waukesha, Wisconsin.
+Handcrafted, one-of-a-kind arrangements. Every bit of our profit goes to purpose.
 
 **Live site:** https://a-devine.github.io/Petals_Brand_Guide/
 
@@ -16,12 +16,17 @@ specimen lives as a real file in `brand/`.
 ├── index.html          # the brand guide (single page, ~46 KB)
 ├── .nojekyll           # tells GitHub Pages to serve files as-is
 └── brand/              # downloadable assets
-    ├── logo-primary.svg / .png            # full stacked lockup (master)
-    ├── logo-primary-transparent.svg       # same master, named for the download link
-    ├── logo-reverse.svg / .png            # light-on-dark version (Linen Cream)
-    ├── logo-icon.svg / .png               # flower mark only (avatar / favicon)
-    ├── logo-horizontal.svg / .png         # horizontal lockup (mark + wordmark)
-    ├── favicon.png                        # 128px flower mark
+    ├── logo-primary.svg / .png            # full stacked lockup, Petal Pink, transparent
+    ├── logo-primary-transparent.svg       # same file, named for the download link
+    ├── logo-reverse.svg / .png            # stacked lockup in Linen Cream, for dark grounds
+    ├── logo-icon.svg / .png               # flower mark only
+    ├── logo-horizontal.svg / .png         # flower, rule, wordmark and descriptor line
+    ├── favicon.png                        # 180px square icon, pink on cream
+    ├── petals-and-purpose-logo-kit.zip    # the complete kit as one download
+    ├── kit/                               # the complete kit, unzipped (see kit/README.md)
+    │   ├── svg/                           # 19 vector files
+    │   ├── png/                           # 22 raster exports at fixed sizes
+    │   └── favicon.ico
     ├── palette.svg / .png                 # six-tone color reference
     ├── typography.svg / .png              # Cinzel · Cormorant · Inter specimen
     └── brand-guide.pdf                    # printable two-page summary
@@ -56,7 +61,16 @@ then open `http://localhost:8000`.
 
 ## Notes
 
-- The **horizontal lockup** was composed to the brand-guide spec (real flower mark + Cinzel
-  wordmark + Cormorant descriptor). Swap `brand/logo-horizontal.*` if a different master exists.
-- The logo mark is Petal Pink — do not recolor outside the palette. Minimum sizes and clear-space
+- The logo files were redrawn in December 2026 from the original stacked logo, keeping its
+  design and line weight. In the original, the flower and the cartouche were one fused outline
+  and the lettering was live text, so the flower could not be used alone and the name changed
+  typeface wherever Cinzel was not installed. Now the flower, the cartouche and the lettering
+  are separate shapes and all lettering is outlined: no fonts, embedded images or external
+  references, so the files render the same everywhere.
+- The top-level `brand/logo-*` files keep their old names so existing links still work. They
+  are copies of files in `brand/kit/`, which is the master set.
+- The stacked, mark and icon files include one cap-height of clear space. Do not crop them.
+- `brand-guide.pdf` was made before the redraw and still shows the earlier drawing. The design
+  is the same; regenerate it when the guide is next revised.
+- The logo mark is Petal Pink. Do not recolor outside the palette. Minimum sizes and clear-space
   rules are in the guide (§ 01) and the PDF.
